@@ -61,3 +61,10 @@ Os seis eventos iniciais (Feira Cultural, Festival de Música, Campeonato de Fut
 - Não há login, backend, pagamentos, mapas ou notificações.
 - O AsyncStorage não é criptografado; não cadastre dados sensíveis.
 - Os eventos de exemplo têm datas em 2027. Na tela Início aparecem apenas eventos com data futura; na tela Explorar aparecem todos.
+
+## 👥 Colaboradores
+
+- Carlos Joab Pessoa de Oliveira
+- José Michael Domingos
+- Arthur Vinícius Gomes Souza
+- Augusto Cesar Gomes Moreno
